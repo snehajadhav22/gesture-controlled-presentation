@@ -1,20 +1,40 @@
-# 🎯 Gesture Controlled Slides
+# 🎤 Gesture Controlled Presentation System
 
-A Python-based project that allows users to control presentation slides using hand gestures through a webcam.
+Control PowerPoint slides using hand gestures powered by Computer Vision.
 
 ## 🚀 Features
-- Touchless slide navigation
-- Real-time hand tracking
-- Uses MediaPipe and OpenCV
-- Keyboard-free presentations
+- 👍 Thumbs Up → Start Slideshow
+- 👉 Swipe Right → Next Slide
+- 👈 Swipe Left → Previous Slide
+- ✊ Fist → Pause / Resume
+- 📷 Real-time Hand Tracking
 
-## 🛠️ Technologies
-- Python
+## 🛠 Tech Stack
+- Python 3.10
 - OpenCV
 - MediaPipe
 - PyAutoGUI
+- NumPy
 
-## ▶️ How to Run
-```bash
-pip install -r requirements.txt
-python main.py
+## ⚙ Installation
+
+1. Create environment
+   conda create -n gesture python=3.10
+
+2. Activate
+   conda activate gesture
+
+3. Install dependencies
+   pip install -r requirements.txt
+
+4. Run
+   python main.py
+
+## 📌 Use Case
+- Smart classrooms
+- Seminar presentations
+- Touchless slide control
+
+## 👩‍💻 Author
+Sneha Jadhav  
+B.Sc. Computer Science
